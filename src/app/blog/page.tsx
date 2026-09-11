@@ -58,6 +58,20 @@ const blogs = [
     date: "July 18, 2026",
     category: "Milestone",
   },
+  {
+  slug: "/odia-language-data-annotation-project",
+  title: "Advancing Odia AI Models: Inside Our Dedicated Language Data Annotation Initiative",
+  image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Odia_annotation.webp",
+  date: "August 18, 2026",
+  category: "Project Update",
+},
+{
+  "slug": "/call-center-process-optimization",
+  "title": "Optimizing Domestic Voice Processes Support: A Look Into Our Call Center Operations",
+  "image": "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Domestic-Voice-Process.webp",
+  "date": "September 12, 2026",
+  "category": "Operational Update",
+}
 ];
 
 export default function BlogPage() {

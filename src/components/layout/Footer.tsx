@@ -103,7 +103,7 @@ export default function Footer() {
               </a>
               <div className="flex items-start gap-2.5 text-sm text-white/40">
                 <MapPin className="h-4 w-4 shrink-0 mt-0.5" />
-                <span>Bhubaneswar, Odisha, India</span>
+                <span>115, 116 and 617 DLF CYBERCITY, Bhubaneswar, Odisha, India</span>
               </div>
             </div>
 

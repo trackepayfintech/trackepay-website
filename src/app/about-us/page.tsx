@@ -68,6 +68,14 @@ const values = [
 
 const teamMembers = [
   {
+    name: "Diptendu Sekhar Naik",
+    role: "Director",
+    desc: "Data Analytics & Business Development Professional with 10+ years of experience driving growth through data-driven strategies.",
+    initials: "BP",
+    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Diptendu-Sekhar-Naik.webp",
+    linkedin: "https://linkedin.com/in/diptendu-sekhar-naik-6974031ba/",
+  },
+  {
     name: "Biswajit Pradhan",
     role: "CTO",
     desc: "Visionary leader with 10+ years in B2B marketing. Drives strategic growth initiatives and oversees client success across all verticals.",
@@ -91,48 +99,7 @@ const teamMembers = [
     photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Ashish-Kumar-Puntia.webp",
     linkedin: "https://www.linkedin.com/in/ashish-kumar-puntia/",
   },
-
-  {
-    name: "Abhilipsa Das",
-    role: "HR Generalist",
-    desc: "Focused on people-first strategies, enhancing workplace productivity, boosting employee engagement and supporting company vision.",
-    initials: "AD",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Abhilipsa-Das.webp",
-    linkedin: "https://www.linkedin.com/in/abhilipsa-das-1a962a125/",
-  },
-  {
-    name: "Sonalisha Pramanik ",
-    role: "Operations Executive- Admin and Social Media",
-    desc: "Operations Executive managing admin processes and social media to drive efficiency and brand growth.",
-    initials: "SP",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Sonalisha-Pramanik.webp",
-    linkedin: "https://www.linkedin.com/in/sonalisha-pramanik/",
-  },
-   {
-    name: "Jyatirmoy Dey ",
-    role: "Business Analyst",
-    desc: "Data-driven strategist specializing in market research, performance analytics, and ROI optimization for maximum campaign effectiveness.",
-    initials: "JD",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Jyatirmoy-Dey.webp",
-    linkedin: "https://www.linkedin.com/in/jyatirmoy10/",
-  },
-   {
-    name: "Sidhant Sankar Das ",
-    role: "Associate Web Developer",
-    desc: "Supports the development of responsive web applications, fixes bugs, and collaborates with the team to deliver high-quality user experiences.",
-    initials: "SD",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Sidhant-Sankar-Das.webp",
-    linkedin: "https://www.linkedin.com/in/sidhant-sankar-das-3412a7299/",
-  },
-   {
-    name: "Chinmaya Swain ",
-    role: "Associate Web Developer",
-    desc: "Supports the development of responsive web applications, fixes bugs, and collaborates with the team to deliver high-quality user experiences.",
-    initials: "CS",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Chinmaya-Swain.webp",
-    linkedin: "https://www.linkedin.com/in/chinmaya-swain-75a81a292/",
-  },
-   {
+ {
     name: "Subham Sidhartha Sahoo ",
     role: "Associate Web Developer",
     desc: "Supports the development of responsive web applications, fixes bugs, and collaborates with the team to deliver high-quality user experiences.",

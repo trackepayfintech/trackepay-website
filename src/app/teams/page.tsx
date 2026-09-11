@@ -17,10 +17,10 @@ export const metadata: Metadata = buildMetadata({
 
 const teamMembers = [
   {
-    name: "Diptendu Shekhar Naik",
+    name: "Diptendu Sekhar Naik",
     role: "Director",
     initials: "DN",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Diptendu-Shekhar-Nayak.webp",
+    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Diptendu-Sekhar-Naik.webp",
     quote:
       "At Trackepay, we recognize the distinct challenges faced by small and medium fintech businesses. Our goal is to provide innovative, accessible solutions that empower these organizations to compete and thrive in today's digital economy.",
   },
