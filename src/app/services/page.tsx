@@ -18,6 +18,9 @@ import {
   Rocket,
   Puzzle,
   ArrowRight,
+  Brain,
+  Headphones,
+  Mic,
 } from "lucide-react";
 import CTABanner from "@/components/shared/CTABanner";
 import { buildMetadata } from "@/lib/seo";
@@ -34,6 +37,9 @@ export const metadata: Metadata = buildMetadata({
     "software services bhubaneswar",
     "digital agency bhubaneswar",
     "best software company in bhubaneswar",
+    "odia data annotation",
+    "domestic voice process",
+    "call center operations bhubaneswar",
   ],
 });
 
@@ -132,28 +138,54 @@ const services = [
         title: "HR Management",
         description:
           "Streamline HR workflows with smart employee management and tracking solutions.",
-        href: "/services",
+        href: "/hr-management-system",
       },
       {
         icon: UtensilsCrossed,
         title: "Restaurant Management",
         description:
           "End-to-end restaurant management from orders to billing and analytics.",
-        href: "/services",
+        href: "/hotel-management-system",
       },
       {
         icon: Leaf,
         title: "GreenBubble",
         description:
           "WhatsApp business automation for marketing, sales, and customer support.",
-        href: "/services",
+        href: "/greenbubble-whatsapp-business-api",
       },
       {
         icon: Activity,
         title: "Walytic",
         description:
           "Web analytics and tracking platform for data-driven business decisions.",
-        href: "/services",
+        href: "/walytic",
+      },
+    ],
+  },
+  {
+    category: "Voice & AI Operations",
+    items: [
+      {
+        icon: Brain,
+        title: "Odia AI Data Annotation",
+        description:
+          "High-quality localized language datasets, audio labeling, and NLP model training.",
+        href: "/odia-language-data-annotation-project",
+      },
+      {
+        icon: Headphones,
+        title: "Domestic Voice Process",
+        description:
+          "Optimized call center support and domestic voice process operations for scalable engagement.",
+        href: "/call-center-process-optimization",
+      },
+      {
+        icon: Mic,
+        title: "Odia Voice Operations",
+        description:
+          "Empowering regional customer communication with dedicated Odia domestic voice teams.",
+        href: "/voice-process-executive-odia-domestic",
       },
     ],
   },
