@@ -11,8 +11,6 @@ import {
   Users,
   UtensilsCrossed,
   Shield,
-  Leaf,
-  Activity,
   Search,
   Lightbulb,
   Rocket,
@@ -146,20 +144,6 @@ const services = [
         description:
           "End-to-end restaurant management from orders to billing and analytics.",
         href: "/hotel-management-system",
-      },
-      {
-        icon: Leaf,
-        title: "GreenBubble",
-        description:
-          "WhatsApp business automation for marketing, sales, and customer support.",
-        href: "/greenbubble-whatsapp-business-api",
-      },
-      {
-        icon: Activity,
-        title: "Walytic",
-        description:
-          "Web analytics and tracking platform for data-driven business decisions.",
-        href: "/walytic",
       },
     ],
   },

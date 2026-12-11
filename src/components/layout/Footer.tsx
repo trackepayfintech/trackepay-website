@@ -48,8 +48,6 @@ const companyLinks = [
 ];
 
 const productLinks = [
-  { label: "GreenBubble", href: "/greenbubble-whatsapp-business-api" },
-  { label: "Walytic", href: "/walytic" },
   { label: "HRMS", href: "/hr-management-system" },
   { label: "Attendance System", href: "/attendance-management-system" },
 ];

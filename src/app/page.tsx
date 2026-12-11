@@ -141,8 +141,6 @@ const serviceCategories = [
     services: [
       "HR Management System",
       "Restaurant Management",
-      "GreenBubble (WhatsApp API)",
-      "Walytic (Web Analytics)",
     ],
     href: "/services",
   },
@@ -288,8 +286,6 @@ export default function Home() {
                   {[
                     "HRMS & Payroll Management",
                     "Restaurant Management System",
-                    "WhatsApp Business API",
-                    "Web & Mobile Analytics",
                   ].map((item) => (
                     <li
                       key={item}

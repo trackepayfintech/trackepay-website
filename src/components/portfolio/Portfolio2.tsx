@@ -20,22 +20,6 @@ const projects = [
     image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/crm-product2.webp",
     tags: ["CRM", "Analytics", "Automation"],
   },
-  {
-    slug: "greenbubble-whatsapp-automation",
-    category: "Digital Solutions",
-    title: "GreenBubble: WhatsApp Marketing Automation",
-    description: "Advanced communication layer enabling automated sequences and AI-driven chatbots.",
-    image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/WhatsApp-green-bubble.webp",
-    tags: ["WhatsApp API", "Chatbot", "AI"],
-  },
-  {
-    slug: "walytic-whatsapp",
-    category: "Developer Tools",
-    title: "Walytic: WhatsApp Web API Infrastructure",
-    description: "Comprehensive API platform for account connection and bulk campaigns.",
-    image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/walytic-dashboard.webp",
-    tags: ["API", "SaaS", "Messaging"],
-  },
 ];
 
 export default function PortfolioPage() {

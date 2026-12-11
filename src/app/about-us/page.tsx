@@ -107,7 +107,7 @@ const milestones = [
     year: "Apr 2026",
     title: "AI-Powered Products & Scale",
     description:
-      "Rolled out AI-assisted features across our WhatsApp and analytics products. Crossed 50+ police stations and 150+ enterprise customers across India.",
+      "Expanded AI-assisted features across our software platforms. Crossed 50+ police stations and 150+ enterprise customers across India.",
     image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/corporate-timeline-1.webp",
   },
   {
@@ -116,13 +116,6 @@ const milestones = [
     description:
       "Deployed Sarai 2.0 with the Bhubaneswar–Cuttack Commissionerate Police and expanded smart-policing footprint across Odisha.",
     image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/corporate-timeline-2.webp",
-  },
-  {
-    year: "2024",
-    title: "First Products Launched",
-    description:
-      "Launched GreenBubble (WhatsApp Business API) and Walytic (WhatsApp automation). Strong early traction with marketing and ops teams.",
-    image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/corporate-timeline-3.webp",
   },
   {
     year: "2023",

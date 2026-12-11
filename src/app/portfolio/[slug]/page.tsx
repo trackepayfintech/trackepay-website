@@ -55,54 +55,6 @@ const caseStudies: Record<string, any> = {
       "Revenue Tracking: Instant 'at-a-glance' reporting for invoices"
     ],
   },
-  "greenbubble-whatsapp-automation": {
-    category: "Digital Solutions",
-    title: "GreenBubble: Conversational AI & Messaging",
-    description: "An advanced WhatsApp automation interface designed to manage subscriber growth and AI-driven bots.",
-    client: "Marketing & Support Teams",
-    industry: "MarTech / Automation",
-    image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/WhatsApp-green-bubble.webp",
-    services: ["WhatsApp Cloud API", "Chatbot Development", "Automated Sequences"],
-    challenge: [
-      "Managing high-volume subscriber interactions manually",
-      "Tracking message quotas and AI token usage in real-time",
-      "Scaling outreach through automated messaging sequences"
-    ],
-    approach: [
-      "Deployed a unified dashboard to monitor Subscribers and Messages",
-      "Integrated AI Token tracking for automated bot responses",
-      "Implemented visual analytics for 'Subscriber Growth'"
-    ],
-    results: [
-      "Automation Hub: Centralized active Bots for hands-free engagement",
-      "Resource Management: 100% transparency on AI Token consumption",
-      "Scalability: Optimized Shared Inbox for team collaboration"
-    ],
-  },
-  "walytic-whatsapp": {
-    category: "Developer Tools",
-    title: "Walytic: Scaling WhatsApp Infrastructure",
-    description: "Built for SaaS tools and agencies, Walytic provides a robust platform to automate workflows via WhatsApp Web API.",
-    client: "Agencies & Software Developers",
-    industry: "SaaS / Automation",
-    image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/walytic-dashboard.webp",
-    services: ["WhatsApp Web API", "Workflow Automation", "Bulk Messaging"],
-    challenge: [
-      "High per-message fees from traditional API providers",
-      "Complexity in connecting multiple WhatsApp accounts",
-      "Need for a developer-friendly infrastructure that scales"
-    ],
-    approach: [
-      "Developed a no-per-message fee model for cost-effective scaling",
-      "Built an intuitive dashboard for account verification",
-      "Integrated real-time reporting for messages sent"
-    ],
-    results: [
-      "Zero per-message fees, reducing operational costs significantly",
-      "Seamless account connection through a unified Unibox",
-      "Automated workflow execution for 24/7 engagement"
-    ],
-  },
 };
 
 export async function generateStaticParams() {

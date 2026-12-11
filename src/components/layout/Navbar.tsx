@@ -24,8 +24,6 @@ const solutionsData = [
     items: [
       { label: "HR Management System", href: "/hr-management-system", desc: "End-to-end workforce management" },
       { label: "Restaurant Management", href: "/hotel-management-system", desc: "POS, inventory & operations" },
-      { label: "GreenBubble", href: "/greenbubble-whatsapp-business-api", desc: "WhatsApp Business API platform" },
-      { label: "Walytic", href: "/walytic", desc: "Web & mobile analytics" },
     ],
   },
   {

@@ -47,7 +47,6 @@ export const metadata: Metadata = {
     "digital marketing agency bhubaneswar",
     "mobile app development bhubaneswar",
     "crm development services india",
-    "whatsapp business api provider india",
     "attendance management software",
     "hotel management software",
     "trackepay",
