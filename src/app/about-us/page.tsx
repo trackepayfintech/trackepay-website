@@ -76,14 +76,6 @@ const teamMembers = [
     linkedin: "https://linkedin.com/in/diptendu-sekhar-naik-6974031ba/",
   },
   {
-    name: "Biswajit Pradhan",
-    role: "CTO",
-    desc: "Visionary leader with 10+ years in B2B marketing. Drives strategic growth initiatives and oversees client success across all verticals.",
-    initials: "BP",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Biswajit-Pradhan.webp",
-    linkedin: "https://linkedin.com/in/biswajit-pradhan",
-  },
-  {
     name: "Biswajit Sahoo",
     role: "Senior Business Analyst",
     desc: "Data-driven strategist specializing in market research, performance analytics, and ROI optimization for maximum campaign effectiveness.",

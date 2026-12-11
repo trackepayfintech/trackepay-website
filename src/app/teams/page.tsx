@@ -25,14 +25,6 @@ const teamMembers = [
       "At Trackepay, we recognize the distinct challenges faced by small and medium fintech businesses. Our goal is to provide innovative, accessible solutions that empower these organizations to compete and thrive in today's digital economy.",
   },
   {
-    name: "Biswajit Pradhan",
-    role: "Co-Founder, CTO",
-    initials: "BP",
-    photo: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Biswajit-Pradhan.webp",
-    quote:
-      "Our software streamlines all aspects of your business operations, from accounting and payroll to invoicing and payments. We build tools that simplify complexity and let you focus on growth.",
-  },
-  {
     name: "Biswajit Sahoo",
     role: "Senior Business Analyst",
     initials: "BS",
