@@ -118,6 +118,13 @@ const milestones = [
     image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/corporate-timeline-2.webp",
   },
   {
+    year: "2024",
+    title: "First Deployments & Market Entry",
+    description:
+      "Expanded our product suite with early fintech and enterprise offerings, onboarding our first police stations and enterprise customers across Odisha.",
+    image: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/corporate-timeline-3.webp",
+  },
+  {
     year: "2023",
     title: "Founded with Vision",
     description:

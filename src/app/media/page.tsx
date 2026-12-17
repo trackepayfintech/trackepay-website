@@ -60,7 +60,23 @@ interface VideoItem {
     thumbnail: string;
     videoId?: string;
     videoUrl?: string;
-    type: "youtube" | "mp4";
+    type: "youtube" | "mp4" | "drive";
+}
+
+function getDriveEmbedUrl(url: string): string {
+    const match = url.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+    if (match && match[1]) {
+        return `https://drive.google.com/file/d/${match[1]}/preview`;
+    }
+    const idMatch = url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+    if (idMatch && idMatch[1]) {
+        return `https://drive.google.com/file/d/${idMatch[1]}/preview`;
+    }
+    return url;
+}
+
+function isDriveUrl(url?: string): boolean {
+    return !!url && (url.includes("drive.google.com") || url.includes("docs.google.com"));
 }
 
 const videos: VideoItem[] = [
@@ -171,6 +187,15 @@ const videos: VideoItem[] = [
         thumbnail: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Sarai2.O-2.webp",
         videoUrl: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/video-sarai-2.O.mp4",
         type: "mp4",
+    },
+    {
+        title: "Sarai-2.O",
+        description: "Smart Citizen Support & Emergency Platform",
+        duration: "0:46",
+        views: "",
+        thumbnail: "https://pub-29088a4621cd4b7ab23bef1697349075.r2.dev/web-assets/Sarai2.O-2.webp",
+        videoUrl: "https://drive.google.com/file/d/1SJ8IkN5W5U-Ib0XeOP28QAS7PbMLLuC6/view?usp=sharing",
+        type: "drive",
     },
 ];
 
@@ -411,7 +436,11 @@ export default function MediaClient() {
 
                                     {/* Video Type Badge */}
                                     <div className="absolute top-2 left-2 bg-black/80 backdrop-blur-sm text-white text-xs font-medium px-2 py-1 rounded-md z-10">
-                                        {video.type === 'youtube' ? 'YouTube' : 'MP4'}
+                                        {video.type === 'youtube'
+                                            ? 'YouTube'
+                                            : isDriveUrl(video.videoUrl) || video.type === 'drive'
+                                            ? 'Drive'
+                                            : 'MP4'}
                                     </div>
 
                                     {/* Duration Badge */}
@@ -585,8 +614,16 @@ export default function MediaClient() {
 
                             {/* Video Container */}
                             <div className="relative aspect-video overflow-hidden rounded-2xl bg-black shadow-2xl">
-                                {/* YouTube Video */}
-                                {activeVideo.type === 'youtube' && activeVideo.videoId && (
+                                {/* Google Drive Embed Video */}
+                                {(activeVideo.type === 'drive' || isDriveUrl(activeVideo.videoUrl)) && activeVideo.videoUrl ? (
+                                    <iframe
+                                        src={getDriveEmbedUrl(activeVideo.videoUrl)}
+                                        title={activeVideo.title}
+                                        allow="autoplay; fullscreen"
+                                        allowFullScreen
+                                        className="absolute inset-0 w-full h-full border-0"
+                                    />
+                                ) : activeVideo.type === 'youtube' && activeVideo.videoId ? (
                                     <iframe
                                         src={`https://www.youtube.com/embed/${activeVideo.videoId}?autoplay=1&rel=0&modestbranding=1`}
                                         title="YouTube video player"
@@ -594,10 +631,7 @@ export default function MediaClient() {
                                         allowFullScreen
                                         className="absolute inset-0 w-full h-full"
                                     />
-                                )}
-
-                                {/* MP4 Self-Hosted Video */}
-                                {activeVideo.type === 'mp4' && activeVideo.videoUrl && (
+                                ) : activeVideo.type === 'mp4' && activeVideo.videoUrl ? (
                                     <video
                                         ref={videoRef}
                                         src={activeVideo.videoUrl}
@@ -608,7 +642,7 @@ export default function MediaClient() {
                                     >
                                         Your browser does not support the video tag.
                                     </video>
-                                )}
+                                ) : null}
                             </div>
 
                             {/* Video Info and Counter */}
